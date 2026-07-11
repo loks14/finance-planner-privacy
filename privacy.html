@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Finance Planner</title>
+  <meta name="description" content="Finance Planner is a fully offline personal finance app. Everything stays on your device." />
+  <style>
+    :root {
+      --brand: #0F766E;
+      --brand-2: #14B8A6;
+      --brand-tint: #CCFBF1;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --text-2: #334155;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 20px;
+      --shadow: 0 2px 12px rgba(15,23,42,0.06);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .header {
+      background: linear-gradient(135deg, #0F766E 0%, #14B8A6 100%);
+      color: #fff;
+      padding: 48px 24px 56px;
+    }
+    .header-inner { max-width: 780px; margin: 0 auto; }
+    .header h1 { margin: 0 0 8px; font-size: 32px; font-weight: 800; letter-spacing: -0.5px; }
+    .header p { margin: 0; opacity: 0.9; font-size: 15px; }
+    .container {
+      max-width: 780px;
+      margin: -32px auto 48px;
+      padding: 0 20px;
+    }
+    .hero {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .hero-icon {
+      width: 52px; height: 52px; flex-shrink: 0;
+      background: var(--brand-tint);
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--brand);
+      font-size: 24px;
+    }
+    .hero h2 { margin: 0 0 4px; font-size: 18px; color: var(--text); }
+    .hero small { color: var(--muted); font-weight: 600; letter-spacing: 0.3px; text-transform: uppercase; font-size: 11px; }
+    .hero p { margin: 12px 0 0; color: var(--text-2); font-size: 14px; }
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+    .card h3 {
+      margin: 0 0 12px;
+      font-size: 17px;
+      color: var(--text);
+      display: flex; align-items: center; gap: 12px;
+    }
+    .icon-chip {
+      width: 36px; height: 36px;
+      background: var(--brand-tint);
+      color: var(--brand);
+      border-radius: 12px;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 18px; flex-shrink: 0;
+    }
+    .card p, .card li {
+      color: var(--text-2);
+      font-size: 14px;
+      margin: 8px 0;
+    }
+    .card ul { padding-left: 20px; margin: 8px 0; }
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 32px;
+      padding: 16px;
+    }
+    .footer a { color: var(--brand); text-decoration: none; font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B1220; --surface: #151D2E; --text: #F1F5F9;
+        --text-2: #CBD5E1; --muted: #94A3B8; --border: #1F2937;
+        --brand-tint: #134E4A;
+      }
+      .header { background: linear-gradient(135deg, #0F766E 0%, #14B8A6 100%); }
+      .icon-chip { color: #5EEAD4; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <h1>Privacy Policy</h1>
+      <p>How Finance Planner handles your data</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-icon">🛡️</div>
+      <div>
+        <small>Offline • No login • No tracking</small>
+        <h2>Your data is yours</h2>
+        <p>Finance Planner was designed with a simple promise: everything you enter stays on your device. Below is exactly what that means in plain language.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3><span class="icon-chip">🔒</span> Everything stays on your device</h3>
+      <p>Finance Planner is a completely offline application. It does not have a backend server, and it does not send your personal or financial data to us or to any third party.</p>
+      <p>All information you enter — including your income, expenses, savings, investments, goals, budget, and financial profile — is stored locally on your device using Android AsyncStorage (or the equivalent on iOS).</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="icon-chip">🙅</span> No accounts, no logins, no tracking</h3>
+      <p>You do not need to register, log in, or provide any email or phone number to use this application.</p>
+      <p>We do not collect analytics, we do not use cookies, and we do not fingerprint your device.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="icon-chip">📦</span> What data we store on your device</h3>
+      <ul>
+        <li><strong>Goals</strong> — the name, amount, duration, and expected return you enter.</li>
+        <li><strong>Budget entries</strong> — categories and amounts you add.</li>
+        <li><strong>Financial profile</strong> — your income, expenses, savings, investments, emergency fund, monthly EMIs, and insurance status.</li>
+        <li><strong>Settings</strong> — your preferred currency and dark-mode preference.</li>
+      </ul>
+      <p>None of this leaves your phone unless you tap <em>Export Data</em> and choose to share it yourself.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="icon-chip">📤</span> Export &amp; share</h3>
+      <p>The <em>Export Data</em> option in Settings lets you share a plain-text JSON copy of your data using the system share sheet.</p>
+      <p>You choose where it goes (email, WhatsApp, Drive, etc.). The exported file is not encrypted, so please only share it with apps and people you trust.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="icon-chip">🗑️</span> Deleting your data</h3>
+      <p>Tap <em>Clear All Data</em> in Settings to instantly remove every goal, budget entry, financial profile field, and preference from your device.</p>
+      <p>Uninstalling the application also removes all stored data.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="icon-chip">🛡️</span> Security</h3>
+      <p>Because your data never leaves your device, there is nothing for us to breach.</p>
+      <p>On-device storage is protected by your device's built-in security (screen lock, OS sandboxing). We recommend enabling a device lock (PIN, biometric) if you store sensitive financial information here.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="icon-chip">📊</span> Calculations are estimates</h3>
+      <p>All projections in this app — SIP, lumpsum, retirement corpus, FIRE number, EMI, insurance recommendations, and so on — are estimates based on the assumptions you enter.</p>
+      <p>They are for planning purposes only and do not constitute financial, tax, or investment advice. Actual outcomes may differ. Consult a certified financial advisor before making major decisions.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="icon-chip">👶</span> Children's privacy</h3>
+      <p>The application is not directed at children under 13, and we do not knowingly collect any information from children.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="icon-chip">🔄</span> Changes to this policy</h3>
+      <p>If we ever change this policy, the updated version will be shipped in the next application update, and the "Last updated" date below will change.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="icon-chip">✉️</span> Contact</h3>
+      <p>If you have questions about this policy or how the application handles your data, please reach out through the app store listing of Finance Planner.</p>
+    </section>
+
+    <p class="footer">
+      Last updated: <strong id="last-updated">1 February 2026</strong><br />
+      &copy; Finance Planner — All data stays on your device.
+    </p>
+  </main>
+
+  <script>
+    document.getElementById('last-updated').textContent =
+      new Date().toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
+  </script>
+</body>
+</html>
